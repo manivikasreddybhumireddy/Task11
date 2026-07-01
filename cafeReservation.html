@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Reservation Form</title>
+    <link rel="stylesheet" href="cafe.css" />
+  </head>
+  <body>
+    <div id="head">
+      <h1>Rayalaseema Cafe ☕</h1>
+      <h3>Where every bite carries the fire and flavor of Rayalaseema 😋</h3>
+      <nav>
+        <a href="cafeHome.html" id="home">Home</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+        <a href="cafeMenu.html">Menu</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+        <a href="cafeAbout.html">About</a>
+      </nav>
+    </div>
+    <div id="one1">
+      <h1>Upcoming Events 🎉</h1>
+      <table
+        border="2"
+        height="350px"
+        width="600px"
+        align="center"
+        valign="center"
+      >
+        <tr>
+          <td colspan="4">Upcoming Events</td>
+        </tr>
+        <tr>
+          <td>Category</td>
+          <td>Event</td>
+          <td>Date</td>
+          <td>Time</td>
+        </tr>
+        <tr>
+          <td rowspan="2">Music</td>
+          <td>Live Music Night</td>
+          <td>10 July 2026</td>
+          <td>7pm</td>
+        </tr>
+        <tr>
+          <td>Acoustic Evening</td>
+          <td>18 July 2026</td>
+          <td>8pm</td>
+        </tr>
+        <tr>
+          <td rowspan="2">Workshop</td>
+          <td>Coffee Workshop</td>
+          <td>15 July 2026</td>
+          <td>5pm</td>
+        </tr>
+        <tr>
+          <td>Dessert Festival</td>
+          <td>20 July 2026</td>
+          <td>6pm</td>
+        </tr>
+      </table>
+      <hr color="white" />
+      <h1>Reserve Your Table 🍽️</h1>
+      <marquee behavior="scroll" direction="left"><h3>Fill in the details and reserve your favourite spot</h3></marquee>
+    </div>
+    <div id="two2">
+      <h1>Reservation Form</h1>
+      <form>
+        <h2>Full Name</h2>
+        <input type="text" placeholder="Enter your name" />
+        <h2>Email</h2>
+        <input type="email" placeholder="Enter mail" />
+        <h2>Phone Number</h2>
+        <input type="number" placeholder="Enter mobile number" />
+        <h2>Reservation Date</h2>
+        <input type="date" />
+        <h2>Reservation Time</h2>
+        <input type="time" />
+        <h2>Number of Guests</h2>
+        <input type="number" />
+        <h2>Occasion</h2>
+        <input type="radio" name="Occasion" value="Birthday" />Birthday<br />
+        <input
+          type="radio"
+          name="Occasion"
+          value="Anniversary"
+        />Anniversary<br />
+        <input type="radio" name="Occasion" value="Casual Visit" />Casual Visit
+
+        <h2>Food Preference</h2>
+        <input type="checkbox" value="Vegetarian" />Vegetarian<br />
+        <input type="checkbox" value="Non-Vegetarian" />Non-Vegetarian<br />
+        <input type="checkbox" value="Vegan" />Vegan
+        <h2>City</h2>
+        <input type="text" placeholder="Enter city name" />
+        <h2>Instagram Profile</h2>
+        <input type="text" placeholder="Paste profile link" />
+        <h2>Special Request</h2>
+        <textarea></textarea><br/><br>
+        <input class="button" type="submit" value="Reserve Now"/>
+        <input class="button" type="submit" value="Reset">
+      </form>
+    </div>
+  </body>
+</html>

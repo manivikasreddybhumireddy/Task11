@@ -1,0 +1,139 @@
+body {
+    background-image: url(backgroundImg.jpeg);
+    background-attachment: fixed;
+    background-position: center;
+    background-size: cover;
+}
+#head {
+    background-color: rgba(0, 0, 0, 0.3);
+    text-align: center;
+    color: white;
+}
+nav {
+    font-size: 20px;
+}
+#one {
+    height: 700px;
+    width: 100vp;
+    text-align: center;
+    background-color: bisque;
+}
+table {
+    vertical-align: middle;
+    td {
+        background-color: #6F4E37;
+    }
+}
+nav a {
+    color: goldenrod;
+    font-weight: bold;
+    font-family: cursive;
+}
+nav a:hover {
+    color: aqua;
+}
+#two {
+    height: 200px;
+    width: 100vp;
+    color: white;
+    background-image: linear-gradient(to left, #dbdcd7 0%, #dddcd7 24%, #e2c9cc 30%, #e7627d 46%, #b8235a 59%, #801357 71%, #3d1635 84%, #1c1a27 100%);
+}
+#three {
+    background-image: linear-gradient(aliceblue, beige, peachpuff);
+    text-align: center;
+}
+#four {
+    background-color: antiquewhite;
+    text-align: center;
+}
+#span1 {
+    background-color: yellow;
+}
+#five {
+    background-color: lightpink;
+    text-align: center;
+}
+#six {
+    background-color: lightslategray;
+    text-align: center;
+    color: white;
+}
+#seven {
+    background-color: gainsboro;
+    text-align: center;
+}
+#eight {
+    background-color:peachpuff;
+    text-align: center;
+}
+#nine {
+    background-color: peru;
+    text-align: center;
+    color: white;
+}
+#one1 {
+    text-align: center;
+    color: white;
+    background-image: url(cafe1.jpeg);
+    height: 550px;
+    width: 100%;
+    background-size: cover;
+}
+#two2 {
+    text-align: center;
+    color: white;
+}
+.button {
+    background-color: chocolate;
+}
+#one11 {
+    text-align: center;
+    background-color: lavender;
+}
+#two22 {
+    text-align: center;
+    background-color: bisque;
+}
+#three33 {
+    text-align: center;
+    background-color: lightcyan;
+}
+#four44 {
+    text-align: center;
+    background-color: lemonchiffon;
+}
+#five55 {
+    text-align: center;
+    background-color: gainsboro;
+}
+#table1 {
+    color: white;
+}
+#six66 {
+    text-align: center;
+    background-color: lightpink;
+}
+#one111 {
+    text-align: center;
+    background-image: url(cafe2.jpeg);
+    height:480px;
+    width:100%;
+    background-size: cover;
+    color: white;
+}
+#two222 {
+    text-align: center;
+    background-color: lightgrey;
+}
+#three333 {
+    text-align: center;
+    background-color: peachpuff ;
+}
+#four444 {
+    text-align: center;
+    background-color: lavenderblush;
+}
+#five555 {
+    text-align: center;
+    background-color: lightgoldenrodyellow;
+}
